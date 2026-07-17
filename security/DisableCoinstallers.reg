@@ -3,9 +3,11 @@ Windows Registry Editor Version 5.00
 ;CAT: Security
 ;PRESET: SIM,ADV,NOSEC
 
-;; Disables auto install of third party drivers on device plugin such as the razer thing that was going around some time ago
-;; Literally impossible to find the name of this key....
+;; Disables auto install of third party drivers on device plugin such as the razer LPE that was going around some time ago or the LG monitor debacle
 
-; Disable auto install of third party drivers on device plug (coff coff razer)
+; Disable auto install of third party drivers on device plug (eg. razer, LG)
 [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Device Installer]
 "DisableCoInstallers"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Device Metadata]
+"PreventDeviceMetadataFromNetwork"=dword:00000001
